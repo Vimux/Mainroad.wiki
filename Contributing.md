@@ -1,5 +1,3 @@
-# Contributing
-
 This document describes requirements for contributing code (Pull Request) to Mainroad theme.
 
 ## Before start new PR
